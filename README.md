@@ -5,7 +5,17 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-Image%20Processing-5c3ee8)
 ![Dataset](https://img.shields.io/badge/Dataset-CelebA-lightgrey)
 
-中文 | [English](#english)
+[![Code license](https://img.shields.io/badge/Code-MIT-238636)](LICENSE)
+
+Explore how preprocessing affects a small convolutional network trained on CelebA. The project studies two dataset labels, `Male` and `Eyeglasses`. Its figures show training progress and examples of classification errors.
+
+[Setup](#installation) · [Run the experiments](#usage) · [Evaluation](#local-results) · [English](#english) · [中文](#中文)
+
+| Training history | Evaluation |
+| --- | --- |
+| ![Training loss](results/training/loss_curve.png) | ![Confusion matrix](results/evaluation/confusion_matrix.png) |
+
+The [MIT license](LICENSE) applies to project code. Obtain the dataset separately under its original terms.
 
 ## 中文
 
@@ -118,7 +128,7 @@ data/archive/list_eval_partition.csv
 建议在虚拟环境中安装依赖：
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 当前依赖包括：
@@ -321,7 +331,7 @@ Raw data is not committed to this repository. Only `data/README.md` and `data/.g
 Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## Usage
